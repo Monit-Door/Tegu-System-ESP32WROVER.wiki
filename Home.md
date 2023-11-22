@@ -1,4 +1,4 @@
-# Welcome to the Monit-Door Tegu-System-ESP32WROVER wiki!
+# Welcome to the Monit-Door Tegu-System-ESP32-WROVER wiki!
 
 This wiki will act as a guide for users who wish to take part in building their own Monit-Door security system.
 
