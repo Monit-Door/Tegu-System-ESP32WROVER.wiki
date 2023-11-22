@@ -57,7 +57,7 @@ For user-friendliness and total ease of use, with very simple configuration setu
 You can also very easily use your own pre-existing VPN service if you have one.
 - In this case you would go to the path: **(Tegu)-(xxxx)-(Custom)**
 
-# Lizard Wizard, fully open-source and privacy focused!
+# Tegu Lizard Wizard, fully open-source and privacy focused!
 
 The above options are fantastic for user friendliness. However, it's important to consider some things:
 
